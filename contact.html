@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Help Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🤝</span>
+                <span class="logo-text">Help Us</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="browse_cases.html" class="nav-link">Browse Cases</a></li>
+                <li><a href="about_us.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.php" class="nav-link">Login</a></li>
+                <li><a href="register.php" class="btn btn-primary">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="about-hero">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Have questions? We'd love to hear from you</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2 style="margin-bottom: 1rem;">Send Us a Message</h2>
+                    
+                    <form action="contact.php" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 style="margin-bottom: 1rem;">Get In Touch</h2>
+                    <p style="color: #6b7280; margin-bottom: 2rem;">
+                        We're here to help and answer any questions you might have. We look forward to hearing from you!
+                    </p>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <div>
+                            <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📧</div>
+                            <h3 style="margin-bottom: 0.25rem;">Email</h3>
+                            <p style="color: #6b7280;">info@helpus.org</p>
+                            <p style="color: #6b7280;">support@helpus.org</p>
+                        </div>
+                        
+                        <div>
+                            <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📞</div>
+                            <h3 style="margin-bottom: 0.25rem;">Phone</h3>
+                            <p style="color: #6b7280;">+256 700 000 000</p>
+                            <p style="color: #6b7280;">+256 701 000 000</p>
+                        </div>
+                        
+                        <div>
+                            <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">📍</div>
+                            <h3 style="margin-bottom: 0.25rem;">Address</h3>
+                            <p style="color: #6b7280;">Plot 123, Kampala Road</p>
+                            <p style="color: #6b7280;">Kampala, Uganda</p>
+                            <p style="color: #6b7280;">P.O. Box 12345</p>
+                        </div>
+                        
+                        <div>
+                            <div style="font-size: 1.5rem; margin-bottom: 0.5rem;">⏰</div>
+                            <h3 style="margin-bottom: 0.25rem;">Business Hours</h3>
+                            <p style="color: #6b7280;">Monday - Friday: 9:00 AM - 5:00 PM</p>
+                            <p style="color: #6b7280;">Saturday: 10:00 AM - 2:00 PM</p>
+                            <p style="color: #6b7280;">Sunday: Closed</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #e5e7eb;">
+                        <h3 style="margin-bottom: 1rem;">Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div style="margin-top: 4rem; background: white; padding: 3rem; border-radius: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);">
+                <h2 style="text-align: center; margin-bottom: 2rem; font-size: 2rem;">Frequently Asked Questions</h2>
+                
+                <div style="display: grid; gap: 2rem; max-width: 800px; margin: 0 auto;">
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem; color: #3b82f6;">How do I create a case?</h3>
+                        <p style="color: #6b7280; line-height: 1.6;">Register as a PWD, log in to your account, and click on "Create Case" in the navigation menu. Fill out the form with your details and submit for admin verification.</p>
+                    </div>
+                    
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem; color: #3b82f6;">How can I donate to a case?</h3>
+                        <p style="color: #6b7280; line-height: 1.6;">Browse cases, select one you'd like to support, and click "View Details". On the case page, fill out the donation form with your amount and payment method.</p>
+                    </div>
+                    
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem; color: #3b82f6;">Is my donation secure?</h3>
+                        <p style="color: #6b7280; line-height: 1.6;">Yes, all donations are tracked securely in our database. We use industry-standard security measures to protect your information.</p>
+                    </div>
+                    
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem; color: #3b82f6;">How long does case verification take?</h3>
+                        <p style="color: #6b7280; line-height: 1.6;">Our admin team typically reviews and verifies cases within 2-3 business days. You'll receive a notification once your case is verified.</p>
+                    </div>
+                    
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem; color: #3b82f6;">Can I donate anonymously?</h3>
+                        <p style="color: #6b7280; line-height: 1.6;">Yes! When making a donation, you can choose to remain anonymous. Your donation will still be tracked but your name won't be displayed publicly.</p>
+                    </div>
+                    
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem; color: #3b82f6;">How do I track my donations?</h3>
+                        <p style="color: #6b7280; line-height: 1.6;">Log in to your account and go to your profile page. There you'll find a complete history of all your donations with dates and amounts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Help Us</h3>
+                    <p>A platform connecting persons with disabilities (PWDs) to donors who want to make a difference in their lives.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse_cases.html">Browse Cases</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Get Started</h3>
+                    <ul>
+                        <li><a href="register.php">Register as PWD</a></li>
+                        <li><a href="register.php">Register as Donor</a></li>
+                        <li><a href="login.php">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📧 info@helpus.org</li>
+                        <li>📞 +256 700 000 000</li>
+                        <li>📍 Kampala, Uganda</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Help Us Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

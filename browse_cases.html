@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Cases - Help Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🤝</span>
+                <span class="logo-text">Help Us</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="browse_cases.html" class="nav-link">Browse Cases</a></li>
+                <li><a href="about_us.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.php" class="nav-link">Login</a></li>
+                <li><a href="register.php" class="btn btn-primary">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main>
+        <div class="container">
+            <h1 style="margin: 2rem 0 1rem;">Browse Cases</h1>
+            <p style="color: #6b7280; margin-bottom: 2rem;">Find and support cases that matter to you</p>
+            
+            <!-- Filters -->
+            <div class="filters">
+                <input type="text" placeholder="Search cases..." style="flex: 1; min-width: 250px; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 6px;">
+                
+                <select style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 6px;">
+                    <option value="">All Categories</option>
+                    <option value="medical">Medical</option>
+                    <option value="education">Education</option>
+                    <option value="equipment">Equipment</option>
+                    <option value="livelihood">Livelihood</option>
+                    <option value="other">Other</option>
+                </select>
+                
+                <button class="btn btn-primary">Search</button>
+                <button class="btn btn-outline">Clear Filters</button>
+            </div>
+            
+            <div style="margin: 1rem 0; color: #6b7280;">
+                Found 12 case(s)
+            </div>
+            
+            <!-- Cases Grid -->
+            <div class="cases-grid">
+                <!-- Repeat case cards -->
+                <div class="case-card">
+                    <div class="case-image" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); color: white; font-size: 3rem;">🦽</div>
+                    <div class="case-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span class="case-category">Medical</span>
+                            <span class="badge badge-verified">Verified</span>
+                        </div>
+                        <h3 class="case-title">Help Me Get a Wheelchair</h3>
+                        <p style="font-size: 0.875rem; color: #6b7280; margin-bottom: 0.5rem;">By John Doe • Kampala</p>
+                        <p class="case-description">I need a motorized wheelchair to regain my independence and mobility.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 65%"></div></div>
+                        <div class="case-stats">
+                            <div><strong>UGX 3,250,000</strong> <span style="color: #6b7280;"> of UGX 5,000,000</span></div>
+                            <div style="color: #6b7280; font-size: 0.875rem;">2 days ago</div>
+                        </div>
+                        <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-image" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; font-size: 3rem;">📚</div>
+                    <div class="case-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span class="case-category">Education</span>
+                            <span class="badge badge-verified">Verified</span>
+                        </div>
+                        <h3 class="case-title">School Fees for Technical Training</h3>
+                        <p style="font-size: 0.875rem; color: #6b7280; margin-bottom: 0.5rem;">By Jane Smith • Entebbe</p>
+                        <p class="case-description">Support my education in computer programming to become independent.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 42%"></div></div>
+                        <div class="case-stats">
+                            <div><strong>UGX 840,000</strong> <span style="color: #6b7280;"> of UGX 2,000,000</span></div>
+                            <div style="color: #6b7280; font-size: 0.875rem;">5 days ago</div>
+                        </div>
+                        <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-image" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: white; font-size: 3rem;">🏪</div>
+                    <div class="case-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span class="case-category">Livelihood</span>
+                            <span class="badge badge-verified">Verified</span>
+                        </div>
+                        <h3 class="case-title">Start a Small Business</h3>
+                        <p style="font-size: 0.875rem; color: #6b7280; margin-bottom: 0.5rem;">By Mary Johnson • Jinja</p>
+                        <p class="case-description">Help me start a tailoring business to support my family.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 28%"></div></div>
+                        <div class="case-stats">
+                            <div><strong>UGX 420,000</strong> <span style="color: #6b7280;"> of UGX 1,500,000</span></div>
+                            <div style="color: #6b7280; font-size: 0.875rem;">1 week ago</div>
+                        </div>
+                        <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-image" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%); color: white; font-size: 3rem;">🏥</div>
+                    <div class="case-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span class="case-category">Medical</span>
+                            <span class="badge badge-verified">Verified</span>
+                        </div>
+                        <h3 class="case-title">Surgery and Medical Treatment</h3>
+                        <p style="font-size: 0.875rem; color: #6b7280; margin-bottom: 0.5rem;">By David Wilson • Mbarara</p>
+                        <p class="case-description">I need urgent surgery to correct my mobility issues.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 15%"></div></div>
+                        <div class="case-stats">
+                            <div><strong>UGX 1,500,000</strong> <span style="color: #6b7280;"> of UGX 10,000,000</span></div>
+                            <div style="color: #6b7280; font-size: 0.875rem;">3 days ago</div>
+                        </div>
+                        <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-image" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #ec4899 0%, #db2777 100%); color: white; font-size: 3rem;">🛠️</div>
+                    <div class="case-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span class="case-category">Equipment</span>
+                            <span class="badge badge-verified">Verified</span>
+                        </div>
+                        <h3 class="case-title">Hearing Aids for Better Communication</h3>
+                        <p style="font-size: 0.875rem; color: #6b7280; margin-bottom: 0.5rem;">By Sarah Brown • Gulu</p>
+                        <p class="case-description">Quality hearing aids will help me communicate better at work.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 82%"></div></div>
+                        <div class="case-stats">
+                            <div><strong>UGX 2,460,000</strong> <span style="color: #6b7280;"> of UGX 3,000,000</span></div>
+                            <div style="color: #6b7280; font-size: 0.875rem;">1 day ago</div>
+                        </div>
+                        <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-image" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%); color: white; font-size: 3rem;">🏠</div>
+                    <div class="case-content">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span class="case-category">Other</span>
+                            <span class="badge badge-verified">Verified</span>
+                        </div>
+                        <h3 class="case-title">Accessible Housing Modifications</h3>
+                        <p style="font-size: 0.875rem; color: #6b7280; margin-bottom: 0.5rem;">By Michael Davis • Kampala</p>
+                        <p class="case-description">Help me modify my home with ramps and accessible facilities.</p>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 38%"></div></div>
+                        <div class="case-stats">
+                            <div><strong>UGX 1,900,000</strong> <span style="color: #6b7280;"> of UGX 5,000,000</span></div>
+                            <div style="color: #6b7280; font-size: 0.875rem;">4 days ago</div>
+                        </div>
+                        <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Help Us</h3>
+                    <p>A platform connecting persons with disabilities (PWDs) to donors who want to make a difference in their lives.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse_cases.html">Browse Cases</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Get Started</h3>
+                    <ul>
+                        <li><a href="register.php">Register as PWD</a></li>
+                        <li><a href="register.php">Register as Donor</a></li>
+                        <li><a href="login.php">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📧 info@helpus.org</li>
+                        <li>📞 +256 700 000 000</li>
+                        <li>📍 Kampala, Uganda</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Help Us Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Us - PWD Assistance Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🤝</span>
+                <span class="logo-text">Help Us</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="browse_cases.html" class="nav-link">Browse Cases</a></li>
+                <li><a href="about_us.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.php" class="nav-link">Login</a></li>
+                <li><a href="register.php" class="btn btn-gradient-green">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Help Us Make a Difference</h1>
+                <p>Connecting persons with disabilities to caring donors who want to help</p>
+                <div>
+                    <a href="browse_cases.html" class="btn btn-gradient-blue">Browse Cases</a>
+                    <a href="register.php" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Impact Statistics -->
+            <section style="margin: 3rem 0;">
+                <h2 style="text-align: center; margin-bottom: 2rem; font-size: 2rem;">Our Impact</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>247</h3>
+                        <p>Active Cases</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3></h3>
+                        <p>Total Donations</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>1,234</h3>
+                        <p>Generous Donors</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>892</h3>
+                        <p>PWDs Registered</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Featured Cases -->
+            <section style="margin: 3rem 0;">
+                <h2 style="text-align: center; margin-bottom: 2rem; font-size: 2rem;">Featured Cases</h2>
+                
+                <div class="cases-grid">
+                    <!-- Case Card 1 -->
+                    <div class="case-card">
+                        <div class="case-image case-image-fallback frame-blue" aria-hidden="true">🦽</div>
+                        
+                        <div class="case-content">
+                            <span class="case-category">Medical</span>
+                            <h3 class="case-title">Help Me Get a Wheelchair</h3>
+                            <p class="case-description">I need a motorized wheelchair to regain my independence and mobility. This will help me attend school and participate in community activities.</p>
+                            
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%"></div>
+                            </div>
+                            
+                            <div class="case-stats">
+                                <div>
+                                    <strong>UGX 3,250,000</strong>
+                                    <span style="color: #6b7280;"> raised of UGX 5,000,000</span>
+                                </div>
+                            </div>
+                            
+                            <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Case Card 2 -->
+                    <div class="case-card">
+                        <div class="case-image case-image-fallback frame-green" aria-hidden="true">📚</div>
+                        
+                        <div class="case-content">
+                            <span class="case-category">Education</span>
+                            <h3 class="case-title">School Fees for Technical Training</h3>
+                            <p class="case-description">Support my education in computer programming to become a software developer and achieve financial independence.</p>
+                            
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 42%"></div>
+                            </div>
+                            
+                            <div class="case-stats">
+                                <div>
+                                    <strong>UGX 840,000</strong>
+                                    <span style="color: #6b7280;"> raised of UGX 2,000,000</span>
+                                </div>
+                            </div>
+                            
+                            <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Case Card 3 -->
+                    <div class="case-card">
+                        <div class="case-image case-image-fallback" aria-hidden="true">🏪</div>
+                        
+                        <div class="case-content">
+                            <span class="case-category">Livelihood</span>
+                            <h3 class="case-title">Start a Small Business</h3>
+                            <p class="case-description">Help me start a tailoring business to support my family and create employment opportunities for others.</p>
+                            
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 28%"></div>
+                            </div>
+                            
+                            <div class="case-stats">
+                                <div>
+                                    <strong>UGX 420,000</strong>
+                                    <span style="color: #6b7280;"> raised of UGX 1,500,000</span>
+                                </div>
+                            </div>
+                            
+                            <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Case Card 4 -->
+                    <div class="case-card">
+                        <div class="case-image case-image-fallback" aria-hidden="true">🏥</div>
+                        
+                        <div class="case-content">
+                            <span class="case-category">Medical</span>
+                            <h3 class="case-title">Surgery and Medical Treatment</h3>
+                            <p class="case-description">I need urgent surgery to correct my mobility issues. Your support will help me walk again and live a normal life.</p>
+                            
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 15%"></div>
+                            </div>
+                            
+                            <div class="case-stats">
+                                <div>
+                                    <strong>UGX 1,500,000</strong>
+                                    <span style="color: #6b7280;"> raised of UGX 10,000,000</span>
+                                </div>
+                            </div>
+                            
+                            <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Case Card 5 -->
+                    <div class="case-card">
+                        <div class="case-image case-image-fallback" aria-hidden="true">🛠️</div>
+                        
+                        <div class="case-content">
+                            <span class="case-category">Equipment</span>
+                            <h3 class="case-title">Hearing Aids for Better Communication</h3>
+                            <p class="case-description">Quality hearing aids will help me communicate better at work and participate fully in society.</p>
+                            
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 82%"></div>
+                            </div>
+                            
+                            <div class="case-stats">
+                                <div>
+                                    <strong>UGX 2,460,000</strong>
+                                    <span style="color: #6b7280;"> raised of UGX 3,000,000</span>
+                                </div>
+                            </div>
+                            
+                            <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Case Card 6 -->
+                    <div class="case-card">
+                        <div class="case-image case-image-fallback" aria-hidden="true">🏠</div>
+                        
+                        <div class="case-content">
+                            <span class="case-category">Other</span>
+                            <h3 class="case-title">Accessible Housing Modifications</h3>
+                            <p class="case-description">Help me modify my home with ramps and accessible bathroom facilities for independent living.</p>
+                            
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 38%"></div>
+                            </div>
+                            
+                            <div class="case-stats">
+                                <div>
+                                    <strong>UGX 1,900,000</strong>
+                                    <span style="color: #6b7280;"> raised of UGX 5,000,000</span>
+                                </div>
+                            </div>
+                            
+                            <a href="case_detail.html" class="btn btn-primary btn-block">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="browse_cases.html" class="btn btn-outline">View All Cases</a>
+                </div>
+            </section>
+            
+            <!-- How It Works -->
+            <section style="margin: 3rem 0; background: white; padding: 3rem; border-radius: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);">
+                <h2 style="text-align: center; margin-bottom: 2rem; font-size: 2rem;">How It Works</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">📝</div>
+                        <h3 style="margin-bottom: 0.5rem;">1. Create Account</h3>
+                        <p style="color: #6b7280;">Register as a PWD or donor</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">📢</div>
+                        <h3 style="margin-bottom: 0.5rem;">2. Post/Browse Cases</h3>
+                        <p style="color: #6b7280;">PWDs post needs, donors browse</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">💝</div>
+                        <h3 style="margin-bottom: 0.5rem;">3. Donate</h3>
+                        <p style="color: #6b7280;">Donors contribute to cases</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">🎉</div>
+                        <h3 style="margin-bottom: 0.5rem;">4. Make Impact</h3>
+                        <p style="color: #6b7280;">Lives are changed together</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section style="margin: 3rem 0; background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); padding: 3rem; border-radius: 12px; text-align: center; color: white;">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem; color: white;">Ready to Make a Difference?</h2>
+                <p style="font-size: 1.125rem; margin-bottom: 2rem; opacity: 0.95;">Join thousands of people already changing lives through Help Us</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="register.php" class="btn" style="background: white; color: #3b82f6;">Register Now</a>
+                    <a href="browse_cases.html" class="btn btn-outline" style="border-color: white; color: white;">Browse Cases</a>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Help Us</h3>
+                    <p>A platform connecting persons with disabilities (PWDs) to donors who want to make a difference in their lives.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse_cases.html">Browse Cases</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Get Started</h3>
+                    <ul>
+                        <li><a href="register.php">Register as PWD</a></li>
+                        <li><a href="register.php">Register as Donor</a></li>
+                        <li><a href="login.php">Login</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📧 info@helpus.org</li>
+                        <li>📞 +256 700 000 000</li>
+                        <li>📍 Kampala, Uganda</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Help Us Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
